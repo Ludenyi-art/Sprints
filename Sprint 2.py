@@ -1,5 +1,3 @@
-# Ludenyi Kelvin
-# scm223-0263/2024
 
 # TOPIC: FINANCIAL RISK MODELLING SYSTEM
 
