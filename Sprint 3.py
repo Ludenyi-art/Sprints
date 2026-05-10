@@ -1,5 +1,3 @@
-# Include kelvin
-
 # TOPIC: FINANCIAL RISK MODELLING
 
 # MILESTONE 5
