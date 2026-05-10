@@ -1,6 +1,3 @@
-#Ludenyi Kelvin
-#SCM223-0263/2024
-
 
 #Milestone 1
 # python implementation(minimal prototype)
